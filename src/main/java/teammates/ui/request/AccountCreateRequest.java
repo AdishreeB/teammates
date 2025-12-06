@@ -78,7 +78,7 @@ public class AccountCreateRequest extends BasicRequest {
         if (!emailError.isEmpty()) {
             errors.add(emailError);
         }
-	if (!this.instructorEmail.matches(""^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$")) {
+	if (!this.instructorEmail.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$")) {
 		errors.add("Invalid e-mail format");
 	}	
 
